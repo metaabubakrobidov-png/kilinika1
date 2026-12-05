@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KLINIK DOCTOR — Zamonaviy tibbiyot markazi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav container">
+    <a class="logo" href="#home">
+      <i class="fa-solid fa-heart-pulse"></i>
+      KLINIK<span>DOCTOR</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#about">Klinika</a>
+      <a href="#doctors">Shifokorlar</a>
+      <a href="#services">Xizmatlar</a>
+      <a href="#rooms">Yotoqxonalar</a>
+      <a href="#gallery">Galereya</a>
+      <a href="#contact">Aloqa</a>
+    </div>
+
+    <a href="#appointment" class="nav-call">
+      <i class="fa-solid fa-calendar-check"></i> Qabulga yozilish
+    </a>
+    <button class="menu-btn" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="hero-info">
+      <div class="hero-label"><i class="fa-solid fa-shield-heart"></i> SIZNING ISHONCHLI KLINIKANGIZ</div>
+      <h1>Salomatlik — eng katta <span>boyligingiz!</span></h1>
+      <p>KLINIK DOCTOR — zamonaviy tibbiyot, malakali shifokorlar va har bir bemor uchun alohida e'tibor.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-blue">Qabulga yozilish <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#about" class="btn btn-white">Klinika haqida</a>
+      </div>
+      <div class="hero-numbers">
+        <div><strong>12+</strong><small>Mutaxassis</small></div>
+        <div><strong>10+</strong><small>Tibbiy xizmat</small></div>
+        <div><strong>24/7</strong><small>G‘amxo‘rlik</small></div>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <img class="hero-main-photo" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1000" alt="Zamonaviy klinika">
+      <img class="hero-small-photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500" alt="Shifokor">
+      <div class="hero-badge"><i class="fa-solid fa-heart-pulse"></i><div><b>Sifatli tibbiyot</b><small>Siz uchun ishonchli xizmat</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="advantages">
+  <div class="container advantage-grid">
+    <div><i class="fa-solid fa-user-doctor"></i><span><b>Tajribali shifokorlar</b><small>Malakali mutaxassislar</small></span></div>
+    <div><i class="fa-solid fa-microscope"></i><span><b>Zamonaviy texnologiya</b><small>Yangi tibbiy uskunalar</small></span></div>
+    <div><i class="fa-solid fa-hospital"></i><span><b>Qulay sharoit</b><small>Toza va shinam xonalar</small></span></div>
+    <div><i class="fa-solid fa-hand-holding-heart"></i><span><b>Mehr va e'tibor</b><small>Individual yondashuv</small></span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about-layout">
+    <div class="about-gallery">
+      <img class="about-big" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900" alt="Klinika ichki ko‘rinishi">
+      <img class="about-small" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600" alt="Tibbiy tekshiruv">
+      <div class="about-sticker"><i class="fa-solid fa-heart"></i><b>Sizning sog‘lig‘ingiz biz uchun muhim</b></div>
+    </div>
+    <div class="about-content">
+      <span class="eyebrow">BIZ HAQIMIZDA</span>
+      <h2>Biz sizning sog‘lig‘ingiz uchun <span>ishlaymiz</span></h2>
+      <p>KLINIK DOCTOR — zamonaviy tibbiy xizmatlar va bemorlarga e'tibor qaratilgan tibbiyot markazi.</p>
+      <p>Bizning maqsadimiz — har bir bemorga qulay muhit, professional maslahat va sifatli xizmat taqdim etish.</p>
+      <div class="about-points">
+        <div><i class="fa-solid fa-circle-check"></i> Xalqaro malaka oshirgan mutaxassislar</div>
+        <div><i class="fa-solid fa-circle-check"></i> Zamonaviy diagnostika uskunalari</div>
+        <div><i class="fa-solid fa-circle-check"></i> Qulay bemorlar xonalari</div>
+        <div><i class="fa-solid fa-circle-check"></i> Bolalar va kattalar uchun xizmatlar</div>
+      </div>
+      <a href="#doctors" class="btn btn-blue">Shifokorlarni ko‘rish</a>
+    </div>
+  </div>
+</section>
+
+<!-- CLINIC PHOTOS -->
+<section class="clinic-photos">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">KLINIKAMIZ</span>
+      <h2>Zamonaviy va <span>qulay muhit</span></h2>
+      <p>Klinikamizning ichki ko‘rinishi va tibbiy sharoitlari.</p>
+    </div>
+    <div class="photo-grid">
+      <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=700" alt="Klinika koridori">
+      <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=700" alt="Tibbiy xona">
+      <img src="https://images.unsplash.com/photo-1626315869436-d6781ba69d6e?w=700" alt="Shifokor xonasi">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700" alt="Tibbiy ko‘rik">
+      <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=700" alt="Tibbiy xizmat">
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section doctors-section" id="doctors">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">BIZNING JAMOA</span>
+      <h2>Bizning <span>shifokorlarimiz</span></h2>
+      <p>Siz uchun xizmat qiladigan malakali mutaxassislar.</p>
+    </div>
+
+    <div class="doctor-grid">
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600" alt="Kardiolog">
+        <div class="doctor-details"><span>KARDIOLOG</span><h3>Shifokor 01</h3><p>Yurak va qon-tomir mutaxassisi</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Kardiolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Stomatolog">
+        <div class="doctor-details"><span>STOMATOLOG</span><h3>Shifokor 02</h3><p>Tish shifokori</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Stomatolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Terapevt">
+        <div class="doctor-details"><span>TERAPEVT</span><h3>Shifokor 03</h3><p>Umumiy tibbiy ko‘rik</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Terapevt" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Pediatr">
+        <div class="doctor-details"><span>PEDIATR</span><h3>Shifokor 04</h3><p>Bolalar shifokori</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Pediatr" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600" alt="Ginekolog">
+        <div class="doctor-details"><span>GINEKOLOG</span><h3>Shifokor 05</h3><p>Ayollar shifokori</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Ginekolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?w=600" alt="Nevropatolog">
+        <div class="doctor-details"><span>NEVROPATOLOG</span><h3>Shifokor 06</h3><p>Asab tizimi mutaxassisi</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Nevropatolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1612531386530-97286d97c2d2?w=600" alt="Jarroh">
+        <div class="doctor-details"><span>JARROH</span><h3>Shifokor 07</h3><p>Jarrohlik mutaxassisi</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Jarroh" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600" alt="LOR">
+        <div class="doctor-details"><span>LOR</span><h3>Shifokor 08</h3><p>Quloq, burun va tomoq</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="LOR" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1591604021695-0c69b7c05981?w=600" alt="Radiolog">
+        <div class="doctor-details"><span>RADIOLOG</span><h3>Shifokor 09</h3><p>Diagnostika mutaxassisi</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Radiolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=600" alt="Ayol terapevt">
+        <div class="doctor-details"><span>TERAPEVT</span><h3>Shifokor 10</h3><p>Ayol shifokor</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Terapevt" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=600" alt="Endokrinolog">
+        <div class="doctor-details"><span>ENDOKRINOLOG</span><h3>Shifokor 11</h3><p>Gormonal tizim mutaxassisi</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Endokrinolog" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+      <article class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1618498082410-b4aa22193b38?w=600" alt="Laboratoriya shifokori">
+        <div class="doctor-details"><span>LABORATORIYA</span><h3>Shifokor 12</h3><p>Tahlil va diagnostika</p><small>🌍 Xalqaro malaka oshirish</small><button data-doctor="Laboratoriya" class="doctor-action">Qabulga yozilish →</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">TIBBIY XIZMATLAR</span>
+      <h2>Bizning <span>xizmatlarimiz</span></h2>
+    </div>
+    <div class="service-grid">
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=500" alt="Kardiologiya"><div><i class="fa-solid fa-heart-pulse"></i><h3>Kardiologiya</h3><p>Yurak salomatligi tekshiruvi.</p></div></div>
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500" alt="Stomatologiya"><div><i class="fa-solid fa-tooth"></i><h3>Stomatologiya</h3><p>Tishlarni davolash va parvarish.</p></div></div>
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=500" alt="Terapiya"><div><i class="fa-solid fa-user-doctor"></i><h3>Terapiya</h3><p>Umumiy tibbiy ko‘rik.</p></div></div>
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=500" alt="Pediatriya"><div><i class="fa-solid fa-baby"></i><h3>Pediatriya</h3><p>Bolalar salomatligi.</p></div></div>
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500" alt="Diagnostika"><div><i class="fa-solid fa-microscope"></i><h3>Diagnostika</h3><p>Laboratoriya va tekshiruvlar.</p></div></div>
+      <div class="service-card"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=500" alt="Nevrologiya"><div><i class="fa-solid fa-brain"></i><h3>Nevrologiya</h3><p>Asab tizimi tekshiruvi.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="section price-section" id="prices">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">XIZMAT NARXLARI</span>
+      <h2>Qulay va <span>tushunarli narxlar</span></h2>
+    </div>
+    <div class="price-grid">
+      <div class="price-card"><div class="price-icon"><i class="fa-solid fa-child-reaching"></i></div><span>BOLALAR UCHUN</span><h3>12 yoshgacha</h3><strong>BEPUL</strong><p>Klinika tomonidan belgilangan xizmatlar 12 yoshgacha bepul.</p><a href="#appointment" class="btn btn-blue">Qabulga yozilish</a></div>
+      <div class="price-card"><div class="price-icon"><i class="fa-solid fa-user"></i></div><span>KATTALAR UCHUN</span><h3>Tibbiy xizmatlar</h3><strong>Kelishilgan</strong><p>Xizmatlar narxini administrator orqali aniqlang.</p><a href="#contact" class="btn btn-blue">Bog‘lanish</a></div>
+    </div>
+    <p class="disclaimer">* Bepul xizmatlar turi va shartlarini klinika belgilaydi.</p>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="section" id="rooms">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">BEMORLAR UCHUN</span>
+      <h2>Shinam <span>yotoqxonalar</span></h2>
+      <p>Dam olish va davolanish uchun qulay xonalar.</p>
+    </div>
+    <div class="room-grid">
+      <div class="room-card">
+        <div class="room-images">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800" alt="Bir kishilik xona">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=500" alt="Xona interyeri">
+        </div>
+        <div class="room-info"><span>01 / SHAXSIY XONA</span><h3>1 kishilik xona</h3><p>Bir bemor uchun shinam va qulay xona.</p><div class="amenities"><span><i class="fa-solid fa-bed"></i> Karavot</span><span><i class="fa-solid fa-snowflake"></i> Konditsioner</span><span><i class="fa-solid fa-tv"></i> Televizor</span></div><strong>1 000 000 <small>so‘m / sutka</small></strong><button class="btn btn-blue book-btn" data-room="1 kishilik xona">Xonani bron qilish</button></div>
+      </div>
+      <div class="room-card">
+        <div class="room-images">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" alt="Ikki kishilik xona">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=500" alt="Yotoqxona">
+        </div>
+        <div class="room-info"><span>02 / OILAVIY XONA</span><h3>2 kishilik xona</h3><p>Ikki bemor uchun qulay va shinam xona.</p><div class="amenities"><span><i class="fa-solid fa-bed"></i> 2 karavot</span><span><i class="fa-solid fa-snowflake"></i> Konditsioner</span><span><i class="fa-solid fa-tv"></i> Televizor</span></div><strong>1 800 000 <small>so‘m / sutka</small></strong><button class="btn btn-blue book-btn" data-room="2 kishilik xona">Xonani bron qilish</button></div>
+      </div>
+    </div>
+    <p class="disclaimer">* Narxlar bir sutka uchun. Xona mavjudligini administrator tasdiqlaydi.</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">FOTOGALEREYA</span>
+      <h2>Klinikamizdan <span>lavhalar</span></h2>
+      <p>Rasmlarni bosib kattalashtirib ko‘rishingiz mumkin.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="Klinika 1">
+      <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=800" alt="Klinika 2">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800" alt="Klinika 3">
+      <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800" alt="Klinika 4">
+      <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=800" alt="Klinika 5">
+      <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=800" alt="Klinika 6">
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800" alt="Klinika 7">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=800" alt="Klinika 8">
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="appointment" id="appointment">
+  <div class="container appointment-layout">
+    <div class="appointment-text">
+      <span class="eyebrow">ONLAYN QABUL</span>
+      <h2>Shifokor qabuliga <span>yoziling!</span></h2>
+      <p>Formani to‘ldiring. Administrator siz bilan bog‘lanib, qabulni tasdiqlaydi.</p>
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800" alt="Shifokor qabuli">
+    </div>
+    <form class="form-box" id="appointmentForm">
+      <h3>Qabulga yozilish</h3>
+      <input type="text" id="fullName" placeholder="Ism va familiya" required>
+      <input type="tel" id="phone" placeholder="Telefon raqami" required>
+      <div class="form-row">
+        <input type="number" id="age" placeholder="Yoshingiz" min="1" max="120" required>
+        <select id="doctor" required>
+          <option value="">Shifokor</option>
+          <option>Kardiolog</option><option>Stomatolog</option>
+          <option>Terapevt</option><option>Pediatr</option>
+          <option>Ginekolog</option><option>Nevropatolog</option>
+          <option>Jarroh</option><option>LOR</option>
+          <option>Radiolog</option><option>Endokrinolog</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <input type="date" id="date" required>
+        <select id="time" required>
+          <option value="">Qabul vaqti</option>
+          <option>09:00</option><option>10:00</option>
+          <option>11:00</option><option>12:00</option>
+          <option>14:00</option><option>15:00</option>
+          <option>16:00</option><option>17:00</option>
+        </select>
+      </div>
+      <textarea id="message" placeholder="Qo‘shimcha izoh"></textarea>
+      <button class="btn btn-blue full" type="submit">Ariza yuborish <i class="fa-solid fa-paper-plane"></i></button>
+      <small>Ma'lumotlaringiz qabul arizasi sifatida saqlanadi.</small>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container contact-layout">
+    <div>
+      <span class="eyebrow">ALOQA</span>
+      <h2>Biz bilan <span>bog‘laning</span></h2>
+      <div class="contact-line"><i class="fa-solid fa-location-dot"></i><div><b>Manzil</b><p>Andijon viloyati, Andijon shahri, Lenski ko‘chasidan o'tgandan so‘ng.</p></div></div>
+      <div class="contact-line"><i class="fa-solid fa-phone"></i><div><b>Telefon</b><p>Telefon raqamini kiriting</p></div></div>
+      <div class="contact-line"><i class="fa-solid fa-clock"></i><div><b>Ish vaqti</b><p>Ish vaqtini kiriting</p></div></div>
+    </div>
+    <div class="map-box"><i class="fa-solid fa-map-location-dot"></i><h3>KLINIK DOCTOR</h3><p>Andijon shahri, O‘zbekiston</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Andijon+Uzbekistan" class="btn btn-blue">Xaritadan ko‘rish</a></div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="register-section" id="register">
+  <div class="container register-layout">
+    <div><span class="eyebrow">KLINIK DOCTOR</span><h2>Biz bilan <span>ro‘yxatdan o‘ting</span></h2><p>Ro‘yxatdan o‘tish uchun faqat uchta ma'lumot kerak. Parol yo‘q!</p></div>
+    <form id="registerForm">
+      <input type="text" id="regName" placeholder="Ismingiz" required>
+      <input type="text" id="regSurname" placeholder="Familiyangiz" required>
+      <input type="tel" id="regPhone" placeholder="Telefon raqamingiz" required>
+      <button class="btn btn-blue full" type="submit">Ro‘yxatdan o‘tish <i class="fa-solid fa-arrow-right"></i></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a href="#home" class="logo footer-logo"><i class="fa-solid fa-heart-pulse"></i> KLINIK<span>DOCTOR</span></a><p>Sog‘lig‘ingiz — bizning ustuvor vazifamiz.</p></div>
+    <div><h3>Sayt bo‘limlari</h3><a href="#about">Klinika haqida</a><a href="#doctors">Shifokorlar</a><a href="#services">Xizmatlar</a><a href="#rooms">Yotoqxonalar</a></div>
+    <div><h3>Aloqa</h3><p>Andijon shahri</p><p>Telefon raqami kiritiladi</p></div>
+    <div><h3>Ijtimoiy tarmoqlar</h3><div class="socials"><a href="#"><i class="fa-brands fa-telegram"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a></div></div>
+  </div>
+  <div class="copyright">© 2026 KLINIK DOCTOR. Barcha huquqlar himoyalangan.</div>
+</footer>
+
+<button id="topBtn" class="top-btn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button id="closeModal" class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+    <i class="fa-solid fa-circle-check"></i>
+    <h2>Muvaffaqiyatli!</h2>
+    <p id="modalText"></p>
+    <button id="okModal" class="btn btn-blue">Yaxshi</button>
+  </div>
+</div>
+
+<div class="image-viewer" id="imageViewer">
+  <button id="closeImage"><i class="fa-solid fa-xmark"></i></button>
+  <img id="largeImage" src="" alt="Kattalashtirilgan rasm">
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
